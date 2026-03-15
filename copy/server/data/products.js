@@ -1,0 +1,113 @@
+// Simple product catalog for backend APIs.
+// Note: Frontend has its own product list with images; this backend list
+// focuses on data needed for APIs (no image imports).
+
+export const products = [
+  {
+    id: "oversized-blazer",
+    name: "Oversized Blazer",
+    price: 145,
+    category: "women",
+    rating: 4.5,
+    reviews: 128,
+    isBestSeller: true,
+    isSustainable: true,
+  },
+  {
+    id: "sustainable-denim",
+    name: "Sustainable Denim",
+    price: 98,
+    category: "women",
+    rating: 4.3,
+    reviews: 95,
+    isBestSeller: true,
+    isSustainable: true,
+  },
+  {
+    id: "knitted-vest",
+    name: "Knitted Vest",
+    price: 85,
+    category: "women",
+    rating: 4.7,
+    reviews: 64,
+    isBestSeller: true,
+    isSustainable: true,
+  },
+  {
+    id: "canvas-tote",
+    name: "Canvas Tote Bag",
+    price: 65,
+    category: "essentials",
+    rating: 4.6,
+    reviews: 203,
+    isBestSeller: true,
+    isSustainable: true,
+  },
+  {
+    id: "sustainable-denim-skirt",
+    name: "Sustainable Denim Skirt",
+    price: 98,
+    category: "women",
+    rating: 4.2,
+    reviews: 56,
+    isSustainable: true,
+  },
+  {
+    id: "cashmere-blend-sweater",
+    name: "Cashmere Blend Sweater",
+    price: 135,
+    category: "women",
+    rating: 4.8,
+    reviews: 142,
+    isSustainable: true,
+  },
+  {
+    id: "tencel-midi-dress",
+    name: "Tencel Midi Dress",
+    price: 145,
+    category: "women",
+    rating: 4.6,
+    reviews: 89,
+    isSustainable: true,
+  },
+  {
+    id: "perfect-white-tee",
+    name: "Perfect White Tee",
+    price: 48,
+    category: "essentials",
+    rating: 4.5,
+    reviews: 312,
+    isSustainable: true,
+  },
+  {
+    id: "recycled-wool-coat",
+    name: "Recycled Wool Coat",
+    price: 245,
+    category: "women",
+    rating: 4.7,
+    reviews: 67,
+    isSustainable: true,
+  },
+  {
+    id: "classic-trench-coat",
+    name: "Classic Trench Coat",
+    price: 195,
+    category: "men",
+    rating: 4.6,
+    reviews: 104,
+    isSustainable: true,
+  },
+  {
+    id: "high-waisted-chinos",
+    name: "High-Waisted Chinos",
+    price: 98,
+    category: "men",
+    rating: 4.4,
+    reviews: 87,
+    isSustainable: true,
+  },
+];
+
+export const getProductById = (id) =>
+  products.find((p) => p.id === String(id));
+
